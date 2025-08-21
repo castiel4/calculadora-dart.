@@ -1,7 +1,7 @@
 import 'dart:io';
 
 void main() {
-  final exp = RegExp(r'^\s*(-?\d+(?:\.\d+)?)\s*([+\-*/])\s*(-?\d+(?:\.\d+)?)\s*$');
+  final exp = RegExp(r'^(-?\d+)([+\-*/])(-?\d+)$');
 
   while (true) {
     stdout.write('Faça sua conta ou digite "sair": ');
